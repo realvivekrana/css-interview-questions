@@ -1,0 +1,137 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.main-heading {
+    text-align: center;
+    font-size: 32px;
+    color: #2c3e50;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+
+.container {
+    width: 80%;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.question-answer {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.question-answer h2 {
+    font-size: 18px;
+    color: #333;
+}
+
+.question-answer p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.question-answer strong {
+    font-weight: bold;
+}
+
+.flex-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.flex-row {
+    flex-direction: row; /* Items in a horizontal row */
+}
+
+.flex-column {
+    flex-direction: column; /* Items in a vertical column */
+}
+
+.flex-item {
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+    width: 100px;
+}
+
+.justify-container {
+    display: flex;
+    justify-content: space-between; /* Distribute items with space between */
+}
+
+.relative-container {
+    position: relative;
+    height: 100px;
+    background-color: #f0f0f0;
+}
+
+.absolute-item {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: #ff5733;
+    color: white;
+    padding: 10px;
+}
+
+.relative-item {
+    position: relative;
+    top: 10px;
+    left: 10px;
+    background-color: #333;
+    color: white;
+    padding: 10px;
+}
+
+.z-index-container {
+    position: relative;
+    height: 100px;
+}
+
+.z-item {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 20px;
+    background-color: lightblue;
+    color: black;
+}
+
+.z-front {
+    z-index: 2;
+}
+
+.z-back {
+    z-index: 1;
+}
+
+.padding-margin-example {
+    display: flex;
+    gap: 20px;
+}
+
+.padded-item {
+    padding: 20px;
+    background-color: #FF6347;
+    color: white;
+}
+
+.margined-item {
+    margin: 20px;
+    background-color: #4682B4;
+    color: white;
+}

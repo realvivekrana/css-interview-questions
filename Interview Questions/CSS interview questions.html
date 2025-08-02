@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Day1 Interview Questions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h1 class="main-heading">CSS Interview Questions</h1>
+
+    <div class="container">
+        <!-- Question 1 -->
+        <div class="question-answer">
+            <h2>Question 1: Difference between flex row and column</h2>
+            <p>Answer: <br>
+                <strong>flex-row:</strong> This is the default setting. The items are placed in a horizontal direction, left to right. <br>
+                <strong>flex-column:</strong> This arranges the items vertically, from top to bottom.
+            </p>
+
+            <!-- Flexbox example with flex-row -->
+            <h3>Example: flex-row</h3>
+            <div class="flex-container flex-row">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+            <p><strong>Explanation:</strong> This example uses <code>flex-direction: row;</code> to place items in a horizontal row.</p>
+
+            <!-- Flexbox example with flex-column -->
+            <h3>Example: flex-column</h3>
+            <div class="flex-container flex-column">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+            <p><strong>Explanation:</strong> This example uses <code>flex-direction: column;</code> to arrange items vertically in a column.</p>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question-answer">
+            <h2>Question 2: Explain inline, internal, and external stylesheet</h2>
+            <p>Answer: <br>
+                <strong>Inline Styles:</strong> Defined directly within an element using the <code>style</code> attribute. Example: <code>&lt;div style="color: red;"&gt;Hello&lt;/div&gt;</code><br>
+                <strong>Internal Styles:</strong> Defined inside the <code>&lt;style&gt;</code> tag in the <code>&lt;head&gt;</code> section of an HTML document. Example: <code>&lt;style&gt; p { color: red; } &lt;/style&gt;</code><br>
+                <strong>External Styles:</strong> Defined in separate CSS files and linked to the HTML document using the <code>&lt;link&gt;</code> tag. Example: <code>&lt;link rel="stylesheet" href="styles.css"&gt;</code>
+            </p>
+
+            <h3>Inline Example</h3>
+            <!-- Inline style example -->
+            <div style="color: red;">This is inline style.</div>
+
+            <h3>Internal Example</h3>
+            <style>
+                .internal-example {
+                    color: blue;
+                }
+            </style>
+            <div class="internal-example">This is internal style.</div>
+
+            <h3>External Example</h3>
+            <!-- Linking to external style.css -->
+            <link rel="stylesheet" href="styles.css">
+            <div class="external-example">This is external style (check styles.css).</div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="question-answer">
+            <h2>Question 3: Justify-content allows you to do what?</h2>
+            <p>Answer: <br>
+                <strong>justify-content</strong> is used to align items along the main axis. It controls how the remaining space is distributed between items. Values: <code>flex-start</code>, <code>flex-end</code>, <code>center</code>, <code>space-between</code>, <code>space-around</code>, <code>space-evenly</code>.
+            </p>
+
+            <h3>Example: justify-content</h3>
+            <div class="justify-container">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+            </div>
+            <p><strong>Explanation:</strong> This example uses <code>justify-content: space-between;</code> to evenly distribute items with space between them.</p>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="question-answer">
+            <h2>Question 4: Difference between absolute and relative positioning</h2>
+            <p>Answer: <br>
+                <strong>Absolute Positioning:</strong> Positioned relative to the nearest positioned ancestor (or the viewport if none exists). It is taken out of the document flow.<br>
+                <strong>Relative Positioning:</strong> Positioned relative to its normal position in the document flow but still takes up space.
+            </p>
+
+            <h3>Example: Absolute Positioning</h3>
+            <div class="relative-container">
+                <div class="absolute-item">Absolute Item</div>
+            </div>
+            <p><strong>Explanation:</strong> The absolute item is positioned relative to the nearest positioned ancestor, which in this case is the body.</p>
+
+            <h3>Example: Relative Positioning</h3>
+            <div class="relative-item">Relative Item</div>
+            <p><strong>Explanation:</strong> The relative item is positioned relative to its original position in the document flow.</p>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="question-answer">
+            <h2>Question 5: What is the z-index in CSS?</h2>
+            <p>Answer: <br>
+                <strong>z-index</strong> controls the stacking order of positioned elements. Higher values are placed in front of lower ones. It only works on elements with a positioning value of <code>relative</code>, <code>absolute</code>, <code>fixed</code>, or <code>sticky</code>.
+            </p>
+
+            <h3>Example: z-index</h3>
+            <div class="z-index-container">
+                <div class="z-item z-front">Front Item</div>
+                <div class="z-item z-back">Back Item</div>
+            </div>
+            <p><strong>Explanation:</strong> The <code>z-index</code> property is used to control which item appears in front. The item with the higher <code>z-index</code> value appears on top.</p>
+        </div>
+
+        <!-- Question 6 -->
+        <div class="question-answer">
+            <h2>Question 6: What is the difference between padding and margin?</h2>
+            <p>Answer: <br>
+                <strong>Padding:</strong> Space inside an element, between the content and the border.<br>
+                <strong>Margin:</strong> Space outside an element, between the border and other elements.
+            </p>
+
+            <h3>Example: Padding and Margin</h3>
+            <div class="padding-margin-example">
+                <div class="padded-item">This item has padding.</div>
+                <div class="margined-item">This item has margin.</div>
+            </div>
+            <p><strong>Explanation:</strong> Padding adds space inside the element, while margin adds space outside the element.</p>
+        </div>
+
+    </div>
+</body>
+</html>
